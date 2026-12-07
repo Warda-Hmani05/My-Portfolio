@@ -1,0 +1,148 @@
+
+/* BODY STYLING */
+body {
+    margin: 0; /* Removes the default margin around the page */
+    font-family: Arial, sans-serif; /* Sets Arial as the main font */
+    background-color: #f4f7fc; /* Sets a light background color */
+    color: #26344a; /* Sets the default text color */
+}
+
+/* NAVIGATION BAR */
+nav {
+    display: flex; /* Places navigation elements in a row */
+    flex-wrap: wrap; /* Allows elements to move to another line if necessary */
+    gap: 20px; /* Adds space between navigation elements */
+    padding: 22px; /* Adds internal spacing */
+    background: #0f3267; /* Sets the navigation background to navy blue */
+    justify-content: center; /* Centers navigation elements horizontally */
+    align-items: center; /* Centers navigation elements vertically */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); /* Adds a subtle shadow below the navbar */
+}
+
+nav a {
+    text-decoration: none; /* Removes the underline from links */
+    color: white; /* Sets link text color to white */
+    font-weight: bold; /* Makes link text bold */
+    font-size: 20px; /* Sets the link font size */
+    transition: 0.3s ease; /* Makes hover effects smooth */
+}
+
+nav a:hover {
+    color: #f9de45; /* Changes link color to yellow when hovering */
+    transform: translateY(-3px); /* Moves the link slightly upward */
+}
+
+nav span {
+    color: #f9de45; /* Colors navigation separators yellow */
+    font-size: 17px; /* Sets separator size */
+}
+
+
+/* SPAN ELEMENTS */
+span {
+    color: #f9de45; /* Sets separator color to yellow */
+    font-weight: bold; /* Makes separator text bold */
+    font-size: 15px; /* Sets separator font size to 15px */
+}
+
+/* FOOTER */
+footer {
+    background-color: #0f3267; /* Sets footer background to navy blue */
+}
+
+/* FOOTER TITLE */
+footer h3 {
+    padding-top: 20px; /* Adds 20px of space above the title */
+    color: #ffffff; /* Sets title color to white */
+    font-size: 20px; /* Sets title font size to 20px */
+    text-align: center; /* Centers the title horizontally */
+}
+
+/* CONTACT SECTION */
+.contact {
+    display: flex; /* Places contact links in a row */
+    gap: 16px; /* Adds space between contact elements */
+    padding: 16px; /* Adds internal spacing */
+    background: #0f3267; /* Sets background color to navy blue */
+    border-bottom: 1px solid #ddd; /* Adds a light gray bottom border */
+    justify-content: center; /* Centers contact elements horizontally */
+}
+
+/* CONTACT LINKS */
+.contact a {
+    text-decoration: none; /* Removes link underlines */
+    color: #ffffff; /* Sets link color to white */
+    font-weight: bold; /* Makes contact links bold */
+    align-items: center; /* Aligns items if the link is a flex container */
+    font-size: 20px; /* Sets contact link font size */
+}
+
+/* CONTACT LINK HOVER EFFECT */
+.contact a:hover {
+    color: #f9de45; /* Changes link color to yellow when hovering */
+}
+
+/* EDUCATION LIST CONTAINER */
+.education-list {
+    max-width: 900px; /* Sets the maximum width to 900px */
+    margin: 0 auto 40px; /* Centers the container and adds 40px bottom margin */
+    padding: 0 20px; /* Adds 20px of horizontal internal spacing */
+    display: flex; /* Uses Flexbox to organize education elements */
+    flex-direction: column; /* Arranges elements vertically */
+    gap: 20px; /* Adds 20px of space between education rows */
+    font-family: Arial, sans-serif; /* Sets the font to Arial */
+}
+
+/* EDUCATION ROW */
+.edu-row {
+    display: flex; /* Places the card and image side by side */
+    align-items: stretch; /* Makes children stretch to the same height */
+    gap: 20px; /* Adds space between the card and image */
+}
+
+/* EDUCATION CARD */
+.edu-card {
+    flex: 1; /* Allows the card to occupy available space */
+    background: #f9f9f9; /* Sets a light gray background */
+    border: 2px solid #0f3267; /* Adds a 2px navy blue border */
+    border-radius: 20px; /* Rounds the card corners */
+    padding: 18px 22px; /* Adds 18px vertical and 22px horizontal spacing */
+}
+
+/* EDUCATION CARD TITLE */
+.edu-card h2 {
+    margin: 0 0 8px; /* Removes top margin and adds 8px bottom margin */
+    color: #0f3267; /* Sets the title color to navy blue */
+}
+
+/* EDUCATION CARD PARAGRAPHS */
+.edu-card p {
+    margin: 6px 0; /* Adds 6px vertical margin and removes horizontal margin */
+    font-size: 17px; /* Sets paragraph font size to 17px */
+}
+
+/* SCHOOL IMAGE */
+.school-photo {
+    width: 240px; /* Sets image width to 240px */
+    height: 160px; /* Sets image height to 160px */
+    border-radius: 20px; /* Rounds the image corners */
+    border: 2px solid #0f3267; /* Adds a navy blue border */
+    flex-shrink: 0; /* Prevents the image from becoming smaller */
+}
+
+/* EDUCATION PAGE TITLE */
+.title-ed {
+    text-align: center; /* Centers the title */
+    color: #0f3267; /* Sets title color to navy blue */
+    font-size: 50px; /* Sets title font size to 50px */
+    text-shadow: 2px 2px #f9de45; /* Adds a yellow shadow to the title */
+}
+
+/* HORIZONTAL LINE */
+hr {
+    border: none; /* Removes the default border */
+    height: 3px; /* Sets the line thickness to 3px */
+    background: #f9de45; /* Sets the line color to yellow */
+    width: 85%; /* Sets the line width to 85% of its container */
+    margin: 0 auto 30px; /* Centers the line and adds 30px bottom margin */
+}

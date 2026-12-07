@@ -1,0 +1,240 @@
+
+/* ============================= */
+/* GENERAL STYLING               */
+/* ============================= */
+
+* {
+    margin: 0; /* Removes default outside spacing */
+    padding: 0; /* Removes default inside spacing */
+    box-sizing: border-box; /* Includes padding and border in element dimensions */
+}
+
+body {
+    font-family: Arial, sans-serif; /* Sets the font of the entire page */
+    background-color: #f4f7fc; /* Sets a light background color */
+    color: #26344a; /* Sets the default text color */
+    line-height: 1.6; /* Adds comfortable spacing between text lines */
+}
+
+/* ============================= */
+/* NAVIGATION BAR                */
+/* ============================= */
+
+nav {
+    display: flex; /* Places navigation elements in a row */
+    flex-wrap: wrap; /* Allows elements to move to another line if necessary */
+    gap: 20px; /* Adds space between navigation elements */
+    padding: 22px; /* Adds internal spacing */
+    background: #0f3267; /* Sets the navigation background to navy blue */
+    justify-content: center; /* Centers navigation elements horizontally */
+    align-items: center; /* Centers navigation elements vertically */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); /* Adds a subtle shadow below the navbar */
+}
+
+nav a {
+    text-decoration: none; /* Removes the underline from links */
+    color: white; /* Sets link text color to white */
+    font-weight: bold; /* Makes link text bold */
+    font-size: 20px; /* Sets the link font size */
+    transition: 0.3s ease; /* Makes hover effects smooth */
+}
+
+nav a:hover {
+    color: #f9de45; /* Changes link color to yellow when hovering */
+    transform: translateY(-3px); /* Moves the link slightly upward */
+}
+
+nav span {
+    color: #f9de45; /* Colors navigation separators yellow */
+    font-size: 17px; /* Sets separator size */
+}
+
+/* ============================= */
+/* MAIN TITLE                    */
+/* ============================= */
+
+h1 {
+    text-align: center; /* Centers the title */
+    color: #0f3267; /* Sets the title color to navy blue */
+    font-size: 42px; /* Sets the title size */
+    margin: 40px 0 25px; /* Adds 40px top, 0 horizontal and 25px bottom spacing */
+    text-shadow: 2px 2px #f9de45; /* Adds a yellow shadow to the title */
+}
+
+/* ============================= */
+/* HORIZONTAL LINE               */
+/* ============================= */
+
+hr {
+    border: none; /* Removes the default border */
+    height: 3px; /* Sets the line thickness */
+    background: #f9de45; /* Makes the line yellow */
+    width: 75%; /* Sets the line width to 75% of its container */
+    margin: 0 auto 40px; /* Centers the line and adds 40px bottom spacing */
+    border-radius: 5px; /* Makes the line edges rounded */
+}
+
+/* ============================= */
+/* INTRODUCTION SECTION          */
+/* ============================= */
+
+.intro {
+    display: flex; /* Places the text and image side by side */
+    align-items: center; /* Vertically centers the text and image */
+    justify-content: center; /* Centers the elements horizontally */
+    gap: 60px; /* Adds 60px of space between the text and image */
+    padding: 30px 8%; /* Adds 30px vertical and 8% horizontal spacing */
+    margin-bottom: 50px; /* Adds space below the introduction section */
+}
+
+/* ============================= */
+/* INTRODUCTION TEXT             */
+/* ============================= */
+
+.intro1 {
+    background: white; /* Sets the paragraph background to white */
+    border-left: 6px solid #f9de45; /* Adds a yellow border on the left */
+    border-radius: 15px; /* Rounds the corners of the paragraph */
+    padding: 35px; /* Adds internal spacing around the text */
+    font-size: 21px; /* Sets the paragraph font size */
+    max-width: 650px; /* Prevents the paragraph from becoming too wide */
+    color: #26344a; /* Sets the paragraph text color */
+    line-height: 1.9; /* Increases spacing between text lines */
+    box-shadow: 0 5px 20px rgba(15, 50, 103, 0.12); /* Adds a subtle shadow */
+    transition: 0.3s ease; /* Makes hover animation smooth */
+}
+
+.intro1:hover {
+    transform: translateY(-5px); /* Moves the paragraph slightly upward */
+    box-shadow: 0 10px 25px rgba(15, 50, 103, 0.2); /* Makes the shadow stronger */
+}
+
+/* ============================= */
+/* PROFILE IMAGE                 */
+/* ============================= */
+
+.profile {
+    width: 350px; /* Sets the image width */
+    height: 450px; /* Sets the image height */
+    object-fit: cover; /* Crops the image without distorting it */
+    border-radius: 25px; /* Rounds the image corners */
+    border: 5px solid white; /* Adds a white border around the image */
+    box-shadow: 8px 8px 0 #f9de45,
+                0 8px 25px rgba(0, 0, 0, 0.15); /* Adds yellow and gray shadows */
+    transition: 0.4s ease; /* Makes the image animation smooth */
+}
+
+.profile:hover {
+    transform: scale(1.03); /* Slightly enlarges the image when hovering */
+}
+
+/* ============================= */
+/* FOOTER                        */
+/* ============================= */
+
+footer {
+    background: #0f3267; /* Sets the footer background to navy blue */
+    padding: 25px 20px; /* Adds internal spacing */
+    margin-top: 40px; /* Adds space above the footer */
+}
+
+footer h3 {
+    color: #f9de45; /* Sets the footer title color to yellow */
+    font-size: 24px; /* Sets the footer title size */
+    text-align: center; /* Centers the footer title */
+    margin-bottom: 15px; /* Adds space below the title */
+}
+
+/* ============================= */
+/* CONTACT INFORMATION           */
+/* ============================= */
+
+.contact {
+    display: flex; /* Places contact links in a row */
+    flex-wrap: wrap; /* Allows links to wrap onto another line */
+    gap: 20px; /* Adds space between contact elements */
+    padding: 15px; /* Adds internal spacing */
+    justify-content: center; /* Centers contact information horizontally */
+    align-items: center; /* Vertically aligns contact elements */
+}
+
+.contact a {
+    text-decoration: none; /* Removes link underlines */
+    color: white; /* Sets link text color to white */
+    font-weight: bold; /* Makes contact links bold */
+    font-size: 16px; /* Sets contact link size */
+    transition: 0.3s ease; /* Makes hover effects smooth */
+}
+
+.contact a:hover {
+    color: #f9de45; /* Changes link color to yellow when hovering */
+    transform: translateY(-3px); /* Moves the link slightly upward */
+}
+
+.contact span {
+    color: #f9de45; /* Colors contact separators yellow */
+}
+
+/* ============================= */
+/* RESPONSIVE DESIGN             */
+/* ============================= */
+
+/* Applies these styles when the screen width is 900px or less */
+
+@media (max-width: 900px) {
+
+    .intro {
+        flex-direction: column; /* Places the image below the text */
+        gap: 35px; /* Adds space between the text and image */
+        text-align: center; /* Centers the introduction text */
+    }
+
+    .intro1 {
+        font-size: 18px; /* Reduces paragraph font size */
+        padding: 25px; /* Reduces internal spacing */
+    }
+
+    .profile {
+        width: 280px; /* Reduces image width */
+        height: 350px; /* Reduces image height */
+    }
+}
+
+/* Applies these styles when the screen width is 600px or less */
+
+@media (max-width: 600px) {
+
+    nav {
+        gap: 12px; /* Reduces spacing between navigation links */
+        padding: 15px; /* Reduces navbar internal spacing */
+    }
+
+    nav a {
+        font-size: 14px; /* Reduces navigation font size */
+    }
+
+    nav span {
+        display: none; /* Hides separators on small screens */
+    }
+
+    h1 {
+        font-size: 30px; /* Reduces title size */
+    }
+
+    .intro {
+        padding: 15px; /* Reduces introduction section spacing */
+    }
+
+    .intro1 {
+        font-size: 16px; /* Reduces paragraph font size */
+    }
+
+    .contact {
+        flex-direction: column; /* Places contact links vertically */
+        gap: 12px; /* Adds space between contact links */
+    }
+
+    .contact span {
+        display: none; /* Hides contact separators on small screens */
+    }
+}

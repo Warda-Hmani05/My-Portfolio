@@ -1,0 +1,202 @@
+
+/* BODY STYLING */
+body {
+    margin: 0; /* Removes the default margin around the page */
+    font-family: Arial, sans-serif; /* Sets Arial as the main font */
+    background-color: #f4f7fc; /* Sets a light background color */
+    color: #26344a; /* Sets the default text color */
+}
+
+/* NAVIGATION BAR */
+nav {
+    display: flex; /* Places navigation elements in a row */
+    flex-wrap: wrap; /* Allows elements to move to another line if necessary */
+    gap: 20px; /* Adds space between navigation elements */
+    padding: 22px; /* Adds internal spacing */
+    background: #0f3267; /* Sets the navigation background to navy blue */
+    justify-content: center; /* Centers navigation elements horizontally */
+    align-items: center; /* Centers navigation elements vertically */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); /* Adds a subtle shadow below the navbar */
+}
+
+nav a {
+    text-decoration: none; /* Removes the underline from links */
+    color: white; /* Sets link text color to white */
+    font-weight: bold; /* Makes link text bold */
+    font-size: 20px; /* Sets the link font size */
+    transition: 0.3s ease; /* Makes hover effects smooth */
+}
+
+nav a:hover {
+    color: #f9de45; /* Changes link color to yellow when hovering */
+    transform: translateY(-3px); /* Moves the link slightly upward */
+}
+
+nav span {
+    color: #f9de45; /* Colors navigation separators yellow */
+    font-size: 17px; /* Sets separator size */
+}
+
+span {
+    color: #f9de45; /* Sets separator color to yellow */
+    font-weight: bold; /* Makes separator text bold */
+    font-size: 15px; /* Sets separator font size to 15px */
+}
+
+/* FOOTER */
+footer {
+    background-color: #0f3267; /* Sets footer background to navy blue */
+}
+
+/* FOOTER TITLE */
+footer h3 {
+    padding-top: 20px; /* Adds 20px of space above the title */
+    color: #ffffff; /* Sets title color to white */
+    font-size: 20px; /* Sets title font size to 20px */
+    text-align: center; /* Centers the title horizontally */
+}
+
+/* CONTACT SECTION */
+.contact {
+    display: flex; /* Places contact links in a row */
+    gap: 16px; /* Adds space between contact elements */
+    padding: 16px; /* Adds internal spacing */
+    background: #0f3267; /* Sets background color to navy blue */
+    border-bottom: 1px solid #ddd; /* Adds a light gray bottom border */
+    justify-content: center; /* Centers contact elements horizontally */
+}
+
+/* CONTACT LINKS */
+.contact a {
+    text-decoration: none; /* Removes link underlines */
+    color: #ffffff; /* Sets link color to white */
+    font-weight: bold; /* Makes contact links bold */
+    align-items: center; /* Aligns items if the link is a flex container */
+    font-size: 20px; /* Sets contact link font size */
+}
+
+/* CONTACT LINK HOVER EFFECT */
+.contact a:hover {
+    color: #f9de45; /* Changes link color to yellow when hovering */
+}
+
+/* MAIN PAGE TITLE */
+h1 {
+    text-align: center; /* Centers the main page title */
+    color: #0f3267; /* Colors the heading navy blue */
+    margin: 20px 0 10px; /* Adds 20px top, 0 horizontal, and 10px bottom margin */
+    font-size: 50px; /* Sets the main title font size to 50px */
+    text-shadow: 2px 2px #f9de45; /* Adds a yellow shadow to the title */
+}
+
+/* HORIZONTAL LINE */
+hr {
+    border: none; /* Removes the default browser border */
+    height: 3px; /* Sets the horizontal divider thickness to 3px */
+    background: #f9de45; /* Sets the divider color to yellow */
+    width: 85%; /* Makes the divider occupy 85% of its container width */
+    margin: 0 auto 30px; /* Centers the divider and adds 30px bottom margin */
+}
+
+/* QUIZ CONTAINER */
+.quiz-container {
+    max-width: 850px; /* Sets the maximum width of the quiz to 850px */
+    margin: 0 auto 50px; /* Centers the quiz and adds 50px bottom margin */
+    padding: 0 20px; /* Adds 20px internal spacing on the left and right */
+}
+
+/* QUESTION CARD */
+.question-card {
+    background: #f9f9f9; /* Sets the question card background to light gray */
+    border: 2px solid #0f3267; /* Adds a 2px navy blue border */
+    border-radius: 10px; /* Rounds the card corners */
+    padding: 16px 20px; /* Adds 16px vertical and 20px horizontal internal spacing */
+    margin-bottom: 16px; /* Adds 16px of space below each question card */
+}
+
+/* QUESTION TITLE (LEGEND) */
+.question-card legend {
+    font-weight: bold; /* Makes the question title bold */
+    color: #0f3267; /* Sets the question title color to navy blue */
+    font-size: 18px; /* Sets the question title font size to 18px */
+    padding: 0 8px; /* Adds 8px horizontal spacing */
+}
+
+/* ANSWER LABELS */
+.question-card label {
+    display: block; /* Places each answer on a separate line */
+    margin: 8px 0; /* Adds 8px vertical spacing around each answer */
+    font-size: 16px; /* Sets answer text size to 16px */
+    cursor: pointer; /* Changes the mouse cursor to a pointer when hovering */
+}
+
+/* QUIZ BUTTONS CONTAINER */
+.quiz-actions {
+    display: flex; /* Places buttons in a row */
+    gap: 14px; /* Adds 14px of space between buttons */
+    justify-content: center; /* Centers the buttons horizontally */
+    margin-top: 24px; /* Adds 24px of space above the buttons */
+}
+
+/* COMMON STYLING FOR BOTH BUTTONS */
+#validateBtn,
+#resetBtn {
+    padding: 12px 24px; /* Adds 12px vertical and 24px horizontal internal spacing */
+    font-size: 17px; /* Sets button text size to 17px */
+    font-weight: bold; /* Makes button text bold */
+    border-radius: 8px; /* Rounds the button corners */
+    cursor: pointer; /* Changes the mouse cursor to a pointer */
+    border: 2px solid #0f3267; /* Adds a 2px navy blue border */
+}
+
+/* VALIDATE BUTTON */
+#validateBtn {
+    background: #0f3267; /* Sets button background to navy blue */
+    color: #ffffff; /* Sets button text color to white */
+}
+
+/* VALIDATE BUTTON HOVER EFFECT */
+#validateBtn:hover {
+    background: #f9de45; /* Changes button background to yellow */
+    color: #0f3267; /* Changes button text to navy blue */
+}
+
+/* RESET BUTTON */
+#resetBtn {
+    background: #ffffff; /* Sets button background to white */
+    color: #0f3267; /* Sets button text to navy blue */
+}
+
+/* RESET BUTTON HOVER EFFECT */
+#resetBtn:hover {
+    background: #f9de45; /* Changes button background to yellow */
+}
+
+/* RESULT BOX */
+.result-box {
+    margin-top: 30px; /* Adds 30px of space above the result box */
+    background: #f9f9f9; /* Sets result box background to light gray */
+    border: 3px solid #0f3267; /* Adds a 3px navy blue border */
+    border-radius: 12px; /* Rounds the result box corners */
+    padding: 20px 24px; /* Adds 20px vertical and 24px horizontal internal spacing */
+}
+
+/* RESULT BOX TITLES */
+.result-box h2,
+.result-box h3 {
+    color: #0f3267; /* Sets both heading colors to navy blue */
+    margin-top: 0; /* Removes the default top margin */
+}
+
+/* SCORE TEXT */
+.score-text {
+    font-size: 20px; /* Sets score text size to 20px */
+    font-weight: bold; /* Makes the score text bold */
+    color: #0f3267; /* Sets score text color to navy blue */
+}
+
+/* ANSWER KEY LIST */
+.answer-key-list {
+    padding-left: 20px; /* Adds 20px of space on the left for list markers */
+    line-height: 1.7; /* Increases vertical spacing between list items */
+}

@@ -1,0 +1,171 @@
+
+/* BODY STYLING */
+body {
+    margin: 0; /* Removes the default margin around the page */
+    font-family: Arial, sans-serif; /* Sets Arial as the main font */
+    background-color: #f4f7fc; /* Sets a light background color */
+    color: #26344a; /* Sets the default text color */
+}
+
+/* NAVIGATION BAR */
+nav {
+    display: flex; /* Places navigation elements in a row */
+    flex-wrap: wrap; /* Allows elements to move to another line if necessary */
+    gap: 20px; /* Adds space between navigation elements */
+    padding: 22px; /* Adds internal spacing */
+    background: #0f3267; /* Sets the navigation background to navy blue */
+    justify-content: center; /* Centers navigation elements horizontally */
+    align-items: center; /* Centers navigation elements vertically */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); /* Adds a subtle shadow below the navbar */
+}
+
+nav a {
+    text-decoration: none; /* Removes the underline from links */
+    color: white; /* Sets link text color to white */
+    font-weight: bold; /* Makes link text bold */
+    font-size: 20px; /* Sets the link font size */
+    transition: 0.3s ease; /* Makes hover effects smooth */
+}
+
+nav a:hover {
+    color: #f9de45; /* Changes link color to yellow when hovering */
+    transform: translateY(-3px); /* Moves the link slightly upward */
+}
+
+nav span {
+    color: #f9de45; /* Colors navigation separators yellow */
+    font-size: 17px; /* Sets separator size */
+}
+
+/* MAIN PAGE TITLE */
+h1 {
+    text-align: center; /* Centers the main page title */
+    color: #0f3267; /* Colors the heading navy blue */
+    margin: 20px 0 10px; /* Adds 20px top, 0 horizontal, and 10px bottom margin */
+    font-size: 50px; /* Sets the heading font size to 50px */
+    text-shadow: 2px 2px #f9de45; /* Adds a yellow shadow to the title */
+}
+
+/* HORIZONTAL LINE */
+hr {
+    border: none; /* Removes the default browser border */
+    height: 3px; /* Sets the horizontal divider thickness to 3px */
+    background: #f9de45; /* Sets the divider color to yellow */
+    width: 85%; /* Makes the divider occupy 85% of its container width */
+    margin: 0 auto 30px; /* Centers the divider and adds 30px bottom margin */
+}
+
+/* PASSIONS LIST CONTAINER */
+.passions-list {
+    max-width: 1000px; /* Sets the maximum width to 1000px */
+    margin: 0 auto 50px; /* Centers the container and adds 50px bottom margin */
+    padding: 0 20px; /* Adds 20px internal spacing on the left and right */
+    display: flex; /* Uses Flexbox to organize the passion elements */
+    flex-direction: column; /* Arranges the passion rows vertically */
+    gap: 24px; /* Adds 24px of space between passion rows */
+}
+
+/* PASSION ROW */
+.passion-row {
+    display: flex; /* Places the card and image side by side */
+    align-items: stretch; /* Makes the children stretch to the same height */
+    gap: 18px; /* Adds 18px of space between the elements */
+}
+
+/* PASSION TEXT CARD */
+.passion-card {
+    flex: 1.4; /* Gives the card 1.4 times the flexible space of the image box */
+    background: #f9f9f9; /* Sets the card background to light gray */
+    border: 2px solid #0f3267; /* Adds a 2px navy blue border */
+    border-radius: 12px; /* Rounds the card corners */
+    padding: 20px 24px; /* Adds 20px vertical and 24px horizontal internal spacing */
+}
+
+/* PASSION CARD TITLE */
+.passion-card h2 {
+    margin: 0 0 10px; /* Removes top margin and adds 10px bottom margin */
+    color: #0f3267; /* Sets the title color to navy blue */
+    font-size: 26px; /* Sets the title font size to 26px */
+}
+
+/* PASSION CARD PARAGRAPHS */
+.passion-card p {
+    margin: 8px 0 12px; /* Adds 8px top, 0 horizontal, and 12px bottom margin */
+    font-size: 16px; /* Sets paragraph font size to 16px */
+    line-height: 1.5; /* Sets line spacing to 1.5 times the font size */
+}
+
+/* PASSION CARD LIST */
+.passion-card ul {
+    margin: 0; /* Removes the default outside margin */
+    padding-left: 20px; /* Adds 20px space on the left for list markers */
+    line-height: 1.6; /* Increases spacing between list items */
+}
+
+/* PASSION IMAGE CONTAINER */
+.passion-photo-box {
+    flex: 1; /* Allows the image container to occupy available space */
+    margin: 0; /* Removes the default figure margin */
+    background: #f9f9f9; /* Sets the background color to light gray */
+    border: 2px solid #0f3267; /* Adds a 2px navy blue border */
+    border-radius: 12px; /* Rounds the container corners */
+    overflow: hidden; /* Hides content that goes outside the rounded corners */
+    display: flex; /* Uses Flexbox inside the image container */
+    flex-direction: column; /* Arranges the image and caption vertically */
+}
+
+/* PASSION IMAGE */
+.passion-photo {
+    width: 100%; /* Makes the image occupy the full container width */
+    height: 220px; /* Sets the image height to 220px */
+    object-fit: cover; /* Crops the image without distorting its proportions */
+    display: block; /* Removes the extra space below inline images */
+    flex: 1; /* Allows the image to take available vertical space */
+}
+
+/* IMAGE CAPTION */
+.passion-photo-box figcaption {
+    padding: 10px; /* Adds 10px of internal spacing around the caption */
+    font-size: 15px; /* Sets caption font size to 15px */
+    font-weight: bold; /* Makes caption text bold */
+    color: #0f3267; /* Sets caption text color to navy blue */
+    text-align: center; /* Centers the caption text */
+    border-top: 2px solid #f9de45; /* Adds a yellow border above the caption */
+}
+
+/* FOOTER */
+footer {
+    background-color: #0f3267; /* Sets the footer background to navy blue */
+}
+
+/* FOOTER TITLE */
+footer h3 {
+    margin: 0; /* Removes the default heading margin */
+    padding-top: 20px; /* Adds 20px of space above the title */
+    color: #ffffff; /* Sets the title color to white */
+    font-size: 20px; /* Sets the title font size to 20px */
+    text-align: center; /* Centers the title horizontally */
+}
+
+/* CONTACT SECTION */
+.contact {
+    display: flex; /* Places contact links in a row */
+    gap: 16px; /* Adds 16px of space between contact elements */
+    padding: 16px; /* Adds internal spacing */
+    background: #0f3267; /* Sets the background color to navy blue */
+    border-bottom: 1px solid #ddd; /* Adds a light gray bottom border */
+    justify-content: center; /* Centers contact elements horizontally */
+}
+
+/* CONTACT LINKS */
+.contact a {
+    text-decoration: none; /* Removes link underlines */
+    color: #ffffff; /* Sets link text color to white */
+    font-weight: bold; /* Makes contact links bold */
+    font-size: 20px; /* Sets contact link font size to 20px */
+}
+
+/* CONTACT LINK HOVER EFFECT */
+.contact a:hover {
+    color: #f9de45; /* Changes link color to yellow when hovering */
+}

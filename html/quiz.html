@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Warda Hmani Portfolio</title>
+    <link rel="stylesheet" href="../css/quiz.css">
+</head>
+<body>
+<nav>
+    <a href="../index.html">Home</a>
+    <span>|</span>
+    <a href="../html/education.html">Education</a>
+    <span>|</span>
+    <a href="../html/skills.html">Technical Skills</a>
+    <span>|</span>
+    <a href="../html/projects.html">Experiences:Projects</a>
+    <span>|</span>
+    <a href="../html/passions.html">Passions</a>
+    <span>|</span>
+    <a href="../html/quiz.html">Quiz</a>
+</nav>
+
+<h1>HTML &amp; CSS Quiz</h1>
+<hr>
+
+<main class="quiz-container">
+    <form id="quizForm">
+        <!-- HTML Questions (1 - 5) -->
+        <fieldset class="question-card">
+            <legend>1. (HTML) Which tag creates the largest heading?</legend>
+            <label><input type="radio" name="q1" value="a"> &lt;h1&gt;</label>
+            <label><input type="radio" name="q1" value="b"> &lt;h6&gt;</label>
+            <label><input type="radio" name="q1" value="c"> &lt;p&gt;</label>
+        </fieldset>
+
+        <fieldset class="question-card">
+            <legend>2. (HTML) Which attribute in an &lt;a&gt; tag sets the link address?</legend>
+            <label><input type="radio" name="q2" value="a"> src</label>
+            <label><input type="radio" name="q2" value="b"> href</label>
+            <label><input type="radio" name="q2" value="c"> alt</label>
+        </fieldset>
+
+        <fieldset class="question-card">
+            <legend>3. (HTML) Which tag shows an image on a webpage?</legend>
+            <label><input type="radio" name="q3" value="a"> &lt;img&gt;</label>
+            <label><input type="radio" name="q3" value="b"> &lt;image&gt;</label>
+            <label><input type="radio" name="q3" value="c"> &lt;pic&gt;</label>
+        </fieldset>
+
+        <fieldset class="question-card">
+            <legend>4. (HTML) Which tag creates a bulleted list?</legend>
+            <label><input type="radio" name="q4" value="a"> &lt;ol&gt;</label>
+            <label><input type="radio" name="q4" value="b"> &lt;ul&gt;</label>
+            <label><input type="radio" name="q4" value="c"> &lt;li&gt;</label>
+        </fieldset>
+
+        <fieldset class="question-card">
+            <legend>5. (HTML) Which tag wraps a form?</legend>
+            <label><input type="radio" name="q5" value="a"> &lt;form&gt;</label>
+            <label><input type="radio" name="q5" value="b"> &lt;nav&gt;</label>
+            <label><input type="radio" name="q5" value="c"> &lt;footer&gt;</label>
+        </fieldset>
+
+        <!-- CSS Questions (6 - 10) -->
+        <fieldset class="question-card">
+            <legend>6. (CSS) Which property changes text color?</legend>
+            <label><input type="radio" name="q6" value="a"> background-color</label>
+            <label><input type="radio" name="q6" value="b"> color</label>
+            <label><input type="radio" name="q6" value="c"> font-style</label>
+        </fieldset>
+
+        <fieldset class="question-card">
+            <legend>7. (CSS) Which property changes background color?</legend>
+            <label><input type="radio" name="q7" value="a"> background-color</label>
+            <label><input type="radio" name="q7" value="b"> border-color</label>
+            <label><input type="radio" name="q7" value="c"> text-align</label>
+        </fieldset>
+
+        <fieldset class="question-card">
+            <legend>8. (CSS) Which property adds space inside a box around its content?</legend>
+            <label><input type="radio" name="q8" value="a"> margin</label>
+            <label><input type="radio" name="q8" value="b"> padding</label>
+            <label><input type="radio" name="q8" value="c"> gap</label>
+        </fieldset>
+
+        <fieldset class="question-card">
+            <legend>9. (CSS) Which property centers text horizontally?</legend>
+            <label><input type="radio" name="q9" value="a"> text-align: center;</label>
+            <label><input type="radio" name="q9" value="b"> font-align: center;</label>
+            <label><input type="radio" name="q9" value="c"> align-content: center;</label>
+        </fieldset>
+
+        <fieldset class="question-card">
+            <legend>10. (CSS) Which symbol selects a class in CSS?</legend>
+            <label><input type="radio" name="q10" value="a"> # (hash)</label>
+            <label><input type="radio" name="q10" value="b"> . (dot)</label>
+            <label><input type="radio" name="q10" value="c"> * (asterisk)</label>
+        </fieldset>
+
+        <div class="quiz-actions">
+            <button type="submit" id="validateBtn">Validate Quiz</button>
+            <button type="reset" id="resetBtn">Reset</button>
+        </div>
+    </form>
+
+    <section id="resultBox" class="result-box" hidden>
+        <h2>Your Score</h2>
+        <p id="scoreText" class="score-text"></p>
+        <h3>Correct Answers</h3>
+        <ol id="answerKeyList" class="answer-key-list"></ol>
+    </section>
+</main>
+
+<script>
+const answers = ["a", "b", "a", "b", "a", "b", "a", "b", "a", "b"];
+
+const labels = [
+    "<h1>", "href", "<img>", "<ul>", "<form>",
+    "color", "background-color", "padding",
+    "text-align: center;", ". (dot)"
+];
+
+const form = document.getElementById("quizForm");
+
+form.onsubmit = function(e) {
+    e.preventDefault();
+
+    let score = 0;
+    const list = document.getElementById("answerKeyList");
+    list.innerHTML = "";
+
+    for (let i = 1; i <= 10; i++) {
+        if (form["q" + i].value === answers[i - 1]) {
+            score++;
+        }
+
+        const li = document.createElement("li");
+        li.textContent = "Question " + i + ": ";
+
+        const ans = document.createElement("strong");
+        ans.textContent = labels[i - 1];
+
+        li.appendChild(ans);
+        list.appendChild(li);
+    }
+
+    document.getElementById("scoreText").textContent =
+        "Your score is: " + score + " / 10";
+
+    document.getElementById("resultBox").hidden = false;
+};
+
+form.onreset = function() {
+    document.getElementById("resultBox").hidden = true;
+};
+</script>
+<footer>
+<h3>Contact Me</h3>
+  <div class="contact">
+    <a href="mailto:hamani.ouarda@iit.ens.tn">Email: hamani.ouarda@iit.ens.tn</a>
+    <span>|</span>
+    <a href="tel:+21629722300">Phone: +216 29 722 300</a>
+    <span>|</span>
+    <a href="https://www.linkedin.com/in/warda-hmani-4018682b1" target="_blank">LinkedIn</a>
+    <span>|</span>
+    <a href="https://github.com/Warda-Hmani05" target="_blank">GitHub</a>
+  </div>
+</footer>
+</body>
+</body>
+</html>

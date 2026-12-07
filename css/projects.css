@@ -1,0 +1,234 @@
+
+
+
+body {
+  margin: 0; /* Removes default browser margin around the body */
+  font-family: Arial, sans-serif; /* Applies clean sans-serif typography to the page */
+  background-color: #f4f7fc; /* Sets a light background color */
+    color: #26344a; /* Sets the default text color */
+}
+
+nav {
+    display: flex; /* Places navigation elements in a row */
+    flex-wrap: wrap; /* Allows elements to move to another line if necessary */
+    gap: 20px; /* Adds space between navigation elements */
+    padding: 22px; /* Adds internal spacing */
+    background: #0f3267; /* Sets the navigation background to navy blue */
+    justify-content: center; /* Centers navigation elements horizontally */
+    align-items: center; /* Centers navigation elements vertically */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); /* Adds a subtle shadow below the navbar */
+}
+
+nav a {
+    text-decoration: none; /* Removes the underline from links */
+    color: white; /* Sets link text color to white */
+    font-weight: bold; /* Makes link text bold */
+    font-size: 20px; /* Sets the link font size */
+    transition: 0.3s ease; /* Makes hover effects smooth */
+}
+
+nav a:hover {
+    color: #f9de45; /* Changes link color to yellow when hovering */
+    transform: translateY(-3px); /* Moves the link slightly upward */
+}
+
+nav span {
+    color: #f9de45; /* Colors navigation separators yellow */
+    font-size: 17px; /* Sets separator size */
+}
+/* --- Page Header & Divider --- */
+
+h1 {
+  text-align: center; /* Centers the main page title */
+  color: #0f3267; /* Colors the heading navy blue */
+  /* Makes the main title large (60px) */
+  margin: 20px 0 10px; 
+ 
+    font-size: 50px;
+    text-shadow: 2px 2px #f9de45;
+    /* Adds 20px top margin, 0 left/right, and 10px bottom margin */
+}
+
+hr {
+  border: none; /* Removes the default 3D browser line style */
+  height: 3px; /* Sets the horizontal divider thickness to 3px */
+  background: #f9de45; /* Fills the divider bar with yellow */
+  width: 85%; /* Makes the bar span 85% of the screen width */
+  margin: 0 auto 30px; /* Centers the bar horizontally (auto) and adds 30px space below */
+}
+
+/* --- Section Containers & Headings --- */
+
+.section-block {
+  max-width: 900px; /* Limits section width to 900px (overridden below by 1150px) */
+  margin: 0 auto 40px; /* Centers the section block and adds 40px bottom spacing */
+  padding: 0 20px; /* Adds 20px left/right inner padding so content doesn't touch screen edges */
+}
+
+.section-block > h2 {
+  color: #0f3267; /* Colors direct <h2> section headings navy blue */
+  font-size: 32px; /* Sets section heading size to 32px */
+  border-bottom: 2px solid #f9de45; /* Adds a 2px yellow underline beneath the heading */
+  padding-bottom: 6px; /* Adds 6px space between the heading text and the yellow line */
+  margin-bottom: 20px; /* Adds 20px space below the heading before the first card */
+}
+
+.section-block > h3 {
+  color: #0f3267; /* Colors direct <h3> subheadings (AIESEC, First Skills Club) navy */
+  font-size: 24px; /* Sets subheading size to 24px */
+  margin: 28px 0 14px; /* Adds 28px top space and 14px bottom space */
+}
+
+/* --- Experience & Project Cards --- */
+
+.card {
+  background: #f9f9f9; /* Gives each card a soft light-gray background */
+  border: 2px solid #0f3267; /* Wraps the card in a 2px solid navy border */
+  border-radius: 10px; /* Rounds the corners of the card by 10px */
+  padding: 18px 22px; /* Adds 18px top/bottom and 22px left/right inner padding */
+  margin-bottom: 18px; /* Adds 18px vertical gap between stacked cards */
+}
+
+.card h3,
+.card h4 {
+  margin: 0 0 8px; /* Removes top/side margins and leaves 8px space below card titles */
+  color: #0f3267; /* Colors card titles navy blue */
+  font-size: 20px; /* Sets card title font size to 20px */
+}
+
+.card p {
+  margin: 6px 0; /* Adds 6px top and bottom margin to Period and Stack lines */
+  font-size: 16px; /* Sets paragraph text size to 16px */
+}
+
+.card ul {
+  margin: 10px 0 0; /* Adds 10px space above bullet lists inside cards */
+  padding-left: 20px; /* Indents bullet points by 20px */
+  line-height: 1.5; /* Increases spacing between text lines for easier reading */
+}
+
+/* --- Wider Container Override --- */
+
+.section-block {
+  max-width: 1150px; /* Overrides the earlier 900px width so side-by-side columns fit comfortably */
+  margin: 0 auto 40px; /* Keeps the wider container centered with 40px bottom margin */
+  padding: 0 20px; /* Maintains 20px side padding on smaller screens */
+}
+
+/* --- Video Player Inside Project Card --- */
+
+.media-box {
+  margin-top: 14px; /* Adds 14px space between the bullet list and the video box */
+}
+
+.project-video {
+  width: 100%; /* Makes the video fill the full width of the card */
+  max-height: 420px; /* Caps the video height at 420px so it doesn't become overly tall */
+  border-radius: 8px; /* Rounds the corners of the video player by 8px */
+  border: 2px solid #0f3267; /* Adds a 2px navy frame around the video */
+  background: #000000; /* Sets a black backdrop behind letterboxing bars */
+}
+
+/* --- Shared Photo Card & Caption Styling --- */
+
+.photo-item {
+  margin: 0; /* Removes default browser margins on <figure> elements */
+  background: #f9f9f9; /* Matches the light-gray card background */
+  border: 2px solid #0f3267; /* Adds a 2px navy border around the photo and its caption */
+  border-radius: 10px; /* Rounds the outer corners by 10px */
+  overflow: hidden; /* Clips the top corners of the image so they match the 10px border radius */
+  text-align: center; /* Centers the caption text horizontally */
+  box-sizing: border-box; /* Includes padding and border inside the element's total width */
+}
+
+.exp-photo {
+  width: 100%; /* Makes the image stretch across the full width of its <figure> box */
+  object-fit: cover; /* Crops the image cleanly to fill the box without stretching/distorting */
+  display: block; /* Removes the tiny blank gap browsers add beneath inline images */
+}
+
+.photo-item figcaption {
+  padding: 8px; /* Adds 8px padding around the photo title text */
+  font-size: 14px; /* Sets caption font size to 14px */
+  font-weight: bold; /* Makes the caption bold */
+  color: #0f3267; /* Colors the caption navy blue */
+  background-color: #f9f9f9; /* Sets a light-gray background behind the caption */
+  border-top: 2px solid #f9de45; /* Adds a 2px yellow accent line between photo and title */
+}
+
+/* --- Side-by-Side Layout for AIESEC (Cards Left, Photos Right) --- */
+
+.aiesec-layout {
+  display: flex; /* Places .aiesec-cards and .photo-row side by side in a row */
+  align-items: flex-start; /* Aligns both columns at the top instead of stretching them */
+  gap: 20px; /* Leaves a 20px gap between the left cards column and right photo gallery */
+}
+
+.aiesec-cards {
+  flex: 1.3; /* Gives the text cards column slightly more width (~56%) than the photos */
+}
+
+.aiesec-layout .photo-row {
+  flex: 1; /* Gives the right photo gallery ~44% of the row width */
+  display: flex; /* Turns the photo container into a Flexbox layout */
+  flex-wrap: wrap; /* Allows photos to wrap onto multiple rows (2 per row) */
+  gap: 12px; /* Adds 12px spacing both horizontally and vertically between photos */
+}
+
+.aiesec-layout .photo-item {
+  width: calc(50% - 6px); /* Makes each photo take half the gallery width minus half the 12px gap */
+}
+
+.aiesec-layout .exp-photo {
+  height: 150px; /* Sets a uniform 150px height for all AIESEC thumbnail photos */
+}
+
+/* --- First Skills Club Photos Underneath Cards --- */
+
+.section-block > .photo-row {
+  display: flex; /* Places the two First Skills Club photos side by side in one row */
+  gap: 16px; /* Leaves a 16px gap between the two photo cards */
+  margin-bottom: 22px; /* Adds 22px space below the photo row */
+}
+
+.section-block > .photo-row .photo-item {
+  flex: 1; /* Gives both photo cards equal width (50% each) */
+}
+
+.section-block > .photo-row .exp-photo {
+  height: 240px; /* Sets a taller 240px height for the two wide bottom photos */
+}
+
+/* --- Footer & Contact Links --- */
+
+footer {
+  background-color: #0f3267; /* Sets the footer background to navy blue to match the navbar */
+}
+
+footer h3 {
+  padding-top: 20px; /* Adds 20px space above the footer heading */
+  color: #ffffff; /* Colors the heading white */
+  font-size: 20px; /* Sets heading font size to 20px */
+  text-align: center; /* Centers the heading horizontally */
+}
+
+.contact {
+  display: flex; /* Arranges contact links and dividers in a horizontal row */
+  gap: 16px; /* Adds 16px spacing between contact items */
+  padding: 16px; /* Adds 16px inner padding around the contact row */
+  background: #0f3267; /* Keeps the navy blue background */
+  border-bottom: 1px solid #ddd; /* Adds a thin light-gray line along the bottom */
+  justify-content: center; /* Centers all contact links horizontally */
+}
+
+.contact a {
+  text-decoration: none; /* Removes underlines from contact links */
+  color: #ffffff; /* Makes contact links white */
+  font-weight: bold; /* Makes contact links bold */
+  align-items: center; /* Vertically aligns link content */
+  font-size: 20px; /* Sets font size to 20px (note: extra semicolon at end of line can be removed) */
+}
+
+.contact a:hover {
+  color: #f9de45; /* Changes contact link color to yellow on hover */
+}
